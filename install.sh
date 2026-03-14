@@ -53,6 +53,7 @@ PKGS_CORE="
     bc
     vim
     neovim
+    chafa
 "
 
 # X11 (for dwm)
@@ -67,6 +68,7 @@ PKGS_X11="
     xorg-xev
     xorg-xdpyinfo
     xorg-xinput
+    xscreensaver
     xorg-xmodmap
     xf86-input-wacom
     xclip
@@ -85,6 +87,9 @@ PKGS_X11="
 # Wayland / Hyprland
 PKGS_WAYLAND="
     hyprland
+    hyprlauncher
+    hypridle
+    hyprlock
     xorg-xwayland
     waybar
     wl-clipboard
@@ -108,7 +113,6 @@ PKGS_TERM="
     zathura-djvu
     zathura-ps
     neofetch
-    vimv
 "
 
 # Fonts
@@ -257,6 +261,8 @@ install_aur_pkgs() {
         hyprpaper-git
         hyprpolkitagent-git
         ttf-font-awesome-4
+        librewolf-bin
+        vimv
     "
     for pkg in $AUR_PKGS; do
         pkg=$(echo "$pkg" | tr -d '[:space:]')
