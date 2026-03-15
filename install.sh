@@ -262,7 +262,6 @@ install_aur_pkgs() {
         hyprpolkitagent-git
         ttf-font-awesome-4
         librewolf-bin
-        opentabletdriver
         vimv
     "
     for pkg in $AUR_PKGS; do
